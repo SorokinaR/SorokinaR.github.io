@@ -28,7 +28,7 @@ $$0, 1, 2, 3, 4, 5, 6, 7, 8, 9$$
 ​Ноль обозначает ничего, отсутствие, пустоту — поэтому к натуральным числам он не относится. Считать с него овец бессмысленно: если овец ноль, то и считать нечего.
 
 <div class="chapter-nav">
-  <a class="chapter-nav-link chapter-prev" href="chapters/intro/">← Введение</a>
-  <a class="chapter-nav-link chapter-prev" href="../index/">Оглавление</a>
-  <a class="chapter-nav-link chapter-next" href="chapters/natural_number/">Глава 1. Натуральные числа, или как предки считали овец →</a>
+  <a class="chapter-nav-link chapter-prev" href="/chapters/intro.html">← Введение</a>
+  <a class="chapter-nav-link chapter-prev" href="/../index.html">Оглавление</a>
+  <a class="chapter-nav-link chapter-next" href="/chapters/natural_number.html">Глава 1. Натуральные числа, или как предки считали овец →</a>
 </div>
