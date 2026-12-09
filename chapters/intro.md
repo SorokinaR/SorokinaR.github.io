@@ -24,9 +24,9 @@ lang: ru
 Так что в этом самоучителе мы будем разбираться с математикой, вспоминать базу и заодно прокачивать мозги. 🧠
 
 <div class="chapter-nav">
-  <a class="chapter-nav-link chapter-prev" href="/../index/">← На главную</a>
-  <a class="chapter-nav-link chapter-prev" href="/../index/">Оглавление</a>
-  <a class="chapter-nav-link chapter-next" href="/chapters/natural_number/">Глава 1. Натуральные числа, или как предки считали овец →</a>
+  <a class="chapter-nav-link chapter-prev" href="../index/">← На главную</a>
+  <a class="chapter-nav-link chapter-prev" href="../index/">Оглавление</a>
+  <a class="chapter-nav-link chapter-next" href="chapters/natural_number/">Глава 1. Натуральные числа, или как предки считали овец →</a>
 </div>
 
 
