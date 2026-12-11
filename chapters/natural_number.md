@@ -1,4 +1,4 @@
----
+﻿---
 title: "Натуральные числа"
 description: "Понятие о цифрах и натуральных числах"
 keywords: математика самоучитель, математика с юмором, математика для начинающих, объяснение математики простыми словами, математика без боли, арифметика и алгебра, как понять математику
@@ -30,5 +30,5 @@ $$0, 1, 2, 3, 4, 5, 6, 7, 8, 9$$
 <div class="chapter-nav">
   <a class="chapter-nav-link chapter-prev" href="/chapters/intro.html">← Введение</a>
   <a class="chapter-nav-link chapter-prev" href="/../index.html">Оглавление</a>
-  <a class="chapter-nav-link chapter-next" href="/chapters/natural_number.html">Глава 1. Натуральные числа, или как предки считали овец →</a>
+  <a class="chapter-nav-link chapter-next" href="/chapters/natural_number_categories_classes.html">Глава 2. Разряды и классы натуральных чисел, или как предки спорили, у кого овец больше →</a>
 </div>

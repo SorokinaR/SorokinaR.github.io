@@ -1,0 +1,16 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- галочка корня: жёсткая, чёрная -->
+  <path d="M3 17 L10 26 L14 7"
+        stroke="#111" stroke-width="3.5"
+        fill="none" stroke-linecap="square" stroke-linejoin="miter"/>
+
+  <!-- верхняя черта: очень широкие волны -->
+  <path d="M14 7
+           C 15 -2, 20 16, 23 7
+           C 26 -2, 29 15, 30 11"
+        stroke="#111" stroke-width="3"
+        fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- акцент: большая красная капля на правом конце -->
+  <circle cx="30" cy="11" r="3.2" fill="#FF2D2D"/>
+</svg>
